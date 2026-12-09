@@ -1,0 +1,25 @@
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+.venv_*/
+venv/
+.env
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Local inputs and generated outputs
+/first_input/
+/intermediate/
+/benchmarks/scaling/
+/examples/causal_6clusters_300/runs/
+*.pkl
+*.npy
+
+# Manuscripts and local research notes
+/paper/
+/reports/

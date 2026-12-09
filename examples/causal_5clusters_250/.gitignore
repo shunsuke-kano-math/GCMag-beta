@@ -1,0 +1,6 @@
+# Reproducible demo inputs and results; generate.py creates these locally.
+/data/
+/true_graphs/
+/template_graphs/
+/metadata.csv
+/results/
